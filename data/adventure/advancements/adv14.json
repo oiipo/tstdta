@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Create"
+        },
+        "description": {
+            "text": "Allows you to create simplified versions of farms, create factories, create moving elevators, moving blocks, functional windmills, functional trains, and more."
+        },
+        "icon": {
+            "item": "minecraft:sticky_piston"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

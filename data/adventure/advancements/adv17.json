@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Bundle Enhancements"
+        },
+        "description": {
+            "text": "Bundles can be used to place blocks randomly and now come with multiple enchantments."
+        },
+        "icon": {
+            "item": "minecraft:experience_bottle"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:adv16"
+}

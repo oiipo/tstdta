@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Areas"
+        },
+        "description": {
+            "text": "Areas allow you to zone out specific areas and show messages when you walk into those areas, it can be done by placing down a sign with [Area] at the top and then putting the amount of blocks the area is in with the name under it. RGB colors can also be added to it. The sign should look like Line 1: [Area] 20 | Line 2: Village | Line 3 [RGB] 100,100,100"
+        },
+        "icon": {
+            "item": "minecraft:oak_sign"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

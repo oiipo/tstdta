@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Armor Statues"
+        },
+        "description": {
+            "text": "You can customize statues, and their poses and their attributes."
+        },
+        "icon": {
+            "item": "minecraft:armor_stand"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

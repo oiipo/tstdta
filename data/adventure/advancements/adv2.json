@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Antique Atlas"
+        },
+        "description": {
+            "text": "An antique atlas is a item you can craft that is essentially a more functional map. It'll show other players and waypoints (which you can share) and Create Trains."
+        },
+        "icon": {
+            "item": "minecraft:writable_book"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

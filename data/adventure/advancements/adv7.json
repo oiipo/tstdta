@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Enderscape's Mirror"
+        },
+        "description": {
+            "text": "The Mirror allows you to link the item to a lodestone, and power it up and instantly teleport to that lodestone. There are various enchantments that allow for you to extend the range and teleport interdimensionally."
+        },
+        "icon": {
+            "item": "minecraft:purple_stained_glass"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

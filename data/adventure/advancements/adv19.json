@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Connectible Chains"
+        },
+        "description": {
+            "text": " By right clicking a chain, rope, or a lead to a fence, you can now tie them to other leads or fences. "
+        },
+        "icon": {
+            "item": "minecraft:chain"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

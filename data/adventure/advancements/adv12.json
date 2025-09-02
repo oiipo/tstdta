@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Armourer's Workshop"
+        },
+        "description": {
+            "text": "It allows you to create custom armor sets, custom skins for your tools, or even custom signs or blocks that can be animated."
+        },
+        "icon": {
+            "item": "minecraft:damaged_anvil"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

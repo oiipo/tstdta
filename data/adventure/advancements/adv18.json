@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Invisible item frame"
+        },
+        "description": {
+            "text": " Make item frames invisible by shift + right-clicking a non-dyed glass pane into them. They stay invisible when holding an item, otherwise, they emit particles as indicators."
+        },
+        "icon": {
+            "item": "minecraft:item_frame"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}

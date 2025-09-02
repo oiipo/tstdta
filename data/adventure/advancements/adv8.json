@@ -1,0 +1,24 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Enderpotions"
+        },
+        "description": {
+            "text": "Enderpotions adds two new potions, The potion of wormhole, and the potion of teleportation. The Wormhole potion allows for you to request to teleport to another player, and they can choose to accept or deny it. The teleportation potion will randomly teleport you within a 1000 block radius of the player selected."
+        },
+        "icon": {
+            "item": "minecraft:splash_potion"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "t": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "adventure:root"
+}
